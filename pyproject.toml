@@ -1,0 +1,30 @@
+[project]
+name = "DK2"
+version = "1.0.0"
+
+[tool.ruff]
+# Độ dài tối đa của một dòng code
+line-length = 88
+
+# Số khoảng trắng cho mỗi cấp thụt lề
+# indent-width = 4
+
+[tool.ruff.lint]
+# Các quy tắc kiểm tra code
+select = [
+    "E4",  # Một số lỗi PEP 8
+    "E7",  # Một số lỗi về câu lệnh
+    "E9",  # Lỗi cú pháp và runtime cơ bản
+    "F",   # Phát hiện lỗi như biến/import không sử dụng
+    "I",   # Sắp xếp import
+]
+
+[tool.ruff.format]
+# Sử dụng dấu nháy kép
+quote-style = "double"
+
+# Sử dụng khoảng trắng thay vì tab
+# indent-style = "space"
+
+# Tự nhận diện kiểu xuống dòng của file
+line-ending = "auto"
