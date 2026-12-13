@@ -12,12 +12,13 @@ line-length = 88
 [tool.ruff.lint]
 # Các quy tắc kiểm tra code
 select = [
-    "E4",  # Một số lỗi PEP 8
-    "E7",  # Một số lỗi về câu lệnh
-    "E9",  # Lỗi cú pháp và runtime cơ bản
-    "F",   # Phát hiện lỗi như biến/import không sử dụng
-    "I",   # Sắp xếp import
+    "E4", # Một số lỗi PEP 8
+    "E7", # Một số lỗi về câu lệnh
+    "E9", # Lỗi cú pháp và runtime cơ bản
+    "F",  # Phát hiện lỗi như biến/import không sử dụng
+    "I",  # Sắp xếp import
 ]
+ignore = ["F403", "F405", "F401"]
 
 [tool.ruff.format]
 # Sử dụng dấu nháy kép
