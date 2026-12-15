@@ -12,6 +12,7 @@ class CentralContent(QWidget):
         row1 = QWidget()
 
         colContainer = QHBoxLayout()
+
         colContainer.addWidget(AccountList(), 4)
         colContainer.addWidget(AccountDetail(), 6)
 
