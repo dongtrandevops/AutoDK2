@@ -1,7 +1,9 @@
+import time
+
 import psutil
 import win32gui
 import win32process
-from PySide6.QtCore import QObject, Qt
+from PySide6.QtCore import QObject, Qt, QTimer, Signal
 from PySide6.QtWidgets import (
     QHBoxLayout,
     QLabel,

@@ -6,6 +6,8 @@ class GameClientModel:
     hwnd: int
     pid: int
     title: str
+    width: int
+    height: int
 
 
 @dataclass
