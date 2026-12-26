@@ -8,6 +8,7 @@ class GameClientModel:
     title: str
     width: int
     height: int
+    character_name: str = ""
 
 
 @dataclass

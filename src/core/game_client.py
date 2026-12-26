@@ -1,4 +1,5 @@
 from common.common_qt import *
+from core.game_screen_capturer import GameScreenCapturer
 from model.game_client_model import GameClientModel, GameProcessModel
 
 GAME_PROCESS_NAME = "dj2.exe"
@@ -12,6 +13,7 @@ class GameClient(QObject):
 
     def __init__(self, parent=None):
         super().__init__(parent)
+
         self._game_clients: dict[int, GameClientModel] = {}
 
         self._timer = QTimer(self)
@@ -86,7 +88,6 @@ class GameClient(QObject):
                     width=width,
                     height=height,
                 )
-                return True
 
             title = win32gui.GetWindowText(hwnd)
             if not title:
